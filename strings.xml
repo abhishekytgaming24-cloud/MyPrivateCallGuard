@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Private Call Guard</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_whitelist">Whitelist</string>
+    <string name="nav_history">Blocked</string>
+
+    <!-- Top bar & Language -->
+    <string name="privacy_badge">100% Offline • On-Device Only</string>
+    <string name="switch_language_desc">Switch language</string>
+    <string name="lang_en">EN</string>
+    <string name="lang_hi">हिन्दी</string>
+
+    <!-- Dashboard -->
+    <string name="status_active_title">Call Guard Active</string>
+    <string name="status_active_subtitle">Only whitelisted numbers can ring your phone. All other incoming calls are silently rejected.</string>
+    <string name="status_paused_title">Call Guard Paused</string>
+    <string name="status_paused_subtitle">All incoming calls are currently allowed through.</string>
+    <string name="status_needs_setup_title">Setup Required</string>
+    <string name="status_needs_setup_subtitle">Set this app as your Call Screening app so Android routes incoming calls here.</string>
+    <string name="toggle_call_blocking">Call Blocking</string>
+
+    <string name="stat_allowed_numbers">Allowed Numbers</string>
+    <string name="stat_blocked_total">Blocked Calls</string>
+
+    <string name="setup_checklist_title">System Readiness</string>
+    <string name="role_title">Call Screening Role</string>
+    <string name="role_granted">Granted — Android routes incoming calls through Call Guard</string>
+    <string name="role_missing">Required to intercept and reject incoming calls</string>
+    <string name="role_button">Set Call Screening App</string>
+
+    <string name="contacts_perm_title">Contacts Access (Recommended)</string>
+    <string name="contacts_perm_granted">Granted — Saved non-whitelisted contacts are also screened</string>
+    <string name="contacts_perm_missing">Android skips CallScreeningService for saved contacts unless Contacts access is granted. Needed to block un-whitelisted saved contacts and import contacts.</string>
+    <string name="contacts_perm_button">Grant Access</string>
+
+    <string name="recent_blocked_title">Recent Blocked Calls</string>
+    <string name="view_all">View All</string>
+    <string name="no_recent_blocked">No blocked calls yet. Unknown callers will appear here when rejected.</string>
+    <string name="warning_empty_whitelist">Your whitelist is empty. While Call Guard is ON, all incoming calls will be rejected until you add allowed numbers.</string>
+
+    <!-- Whitelist Screen -->
+    <string name="whitelist_title">Allowed Numbers</string>
+    <string name="search_whitelist_hint">Search name or number…</string>
+    <string name="add_number_btn">Add Number</string>
+    <string name="import_contacts_btn">Import Contacts</string>
+    <string name="empty_whitelist_title">No Allowed Numbers Yet</string>
+    <string name="empty_whitelist_desc">Add trusted numbers manually or import selected contacts. Only numbers on this list can call you when Call Guard is ON.</string>
+    <string name="no_search_results">No matching entries found.</string>
+    <string name="unnamed_contact">Allowed Number</string>
+
+    <!-- Add / Edit Dialog -->
+    <string name="dialog_add_title">Add Allowed Number</string>
+    <string name="dialog_edit_title">Edit Allowed Number</string>
+    <string name="field_name_label">Label / Name (Optional)</string>
+    <string name="field_name_hint">e.g. Mom, Office</string>
+    <string name="field_phone_label">Phone Number</string>
+    <string name="field_phone_hint">e.g. +91 98765 43210</string>
+    <string name="error_invalid_phone">Enter a valid phone number (at least 3 digits).</string>
+    <string name="error_duplicate_phone">This phone number is already in your whitelist.</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_edit">Edit</string>
+
+    <!-- Delete confirmation -->
+    <string name="confirm_delete_title">Remove from Whitelist?</string>
+    <string name="confirm_delete_msg">Calls from %1$s will be automatically rejected while Call Guard is active.</string>
+
+    <!-- Import Contacts Sheet -->
+    <string name="import_sheet_title">Import From Contacts</string>
+    <string name="search_contacts_hint">Search contacts…</string>
+    <string name="select_all">Select All</string>
+    <string name="clear_selection">Clear</string>
+    <string name="already_allowed">Already Allowed</string>
+    <string name="import_selected_count">Import (%1$d)</string>
+    <string name="contacts_permission_rationale_title">Contacts Permission Needed</string>
+    <string name="contacts_permission_rationale_msg">My Private Call Guard never uploads or shares your contacts. Access is used strictly on-device to let you pick numbers and ensure un-whitelisted saved contacts are screened.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="no_contacts_found">No phone contacts found on this device.</string>
+    <string name="loading_contacts">Reading local contacts…</string>
+
+    <!-- Blocked History Screen -->
+    <string name="history_title">Blocked Call History</string>
+    <string name="clear_history_btn">Clear</string>
+    <string name="confirm_clear_history_title">Clear Blocked History?</string>
+    <string name="confirm_clear_history_msg">This removes all blocked call logs from this app. Your whitelist will not be affected.</string>
+    <string name="empty_history_title">No Blocked Calls</string>
+    <string name="empty_history_desc">Incoming calls rejected by My Private Call Guard will be logged here with their number and timestamp.</string>
+    <string name="unknown_caller">Unknown / Private Number</string>
+    <string name="allow_this_number">Allow</string>
+    <string name="rejected_badge">Rejected</string>
+
+    <!-- Feedback Snackbars -->
+    <string name="msg_number_added">Added to whitelist</string>
+    <string name="msg_number_updated">Whitelist entry updated</string>
+    <string name="msg_number_removed">Removed from whitelist</string>
+    <string name="msg_contacts_imported">%1$d contact(s) added to whitelist</string>
+    <string name="msg_history_cleared">Blocked call history cleared</string>
+    <string name="msg_role_not_granted">Call screening role was not granted</string>
+    <string name="msg_role_granted">Call screening role active!</string>
+</resources>

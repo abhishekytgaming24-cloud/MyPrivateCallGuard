@@ -1,0 +1,1 @@
+-keep class com.privateguard.callguard.data.local.** { *; }

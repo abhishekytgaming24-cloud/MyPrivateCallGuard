@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">माई प्राइवेट कॉल गार्ड</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">डैशबोर्ड</string>
+    <string name="nav_whitelist">स्वीकृत सूची</string>
+    <string name="nav_history">ब्लॉक कॉल</string>
+
+    <!-- Top bar & Language -->
+    <string name="privacy_badge">100% ऑफ़लाइन • केवल डिवाइस पर</string>
+    <string name="switch_language_desc">भाषा बदलें</string>
+    <string name="lang_en">EN</string>
+    <string name="lang_hi">हिन्दी</string>
+
+    <!-- Dashboard -->
+    <string name="status_active_title">कॉल गार्ड सक्रिय है</string>
+    <string name="status_active_subtitle">केवल स्वीकृत नंबरों से ही घंटी बजेगी। अन्य सभी आने वाली कॉल अपने आप अस्वीकार कर दी जाएंगी।</string>
+    <string name="status_paused_title">कॉल गार्ड रुका हुआ है</string>
+    <string name="status_paused_subtitle">वर्तमान में सभी आने वाली कॉल की अनुमति है।</string>
+    <string name="status_needs_setup_title">सेटअप आवश्यक है</string>
+    <string name="status_needs_setup_subtitle">कृपया इस ऐप को कॉल स्क्रीनिंग ऐप के रूप में सेट करें ताकि Android आने वाली कॉल की जांच कर सके।</string>
+    <string name="toggle_call_blocking">कॉल ब्लॉकिंग</string>
+
+    <string name="stat_allowed_numbers">स्वीकृत नंबर</string>
+    <string name="stat_blocked_total">ब्लॉक की गई कॉल</string>
+
+    <string name="setup_checklist_title">सिस्टम स्थिति</string>
+    <string name="role_title">कॉल स्क्रीनिंग अनुमति</string>
+    <string name="role_granted">सक्रिय — Android आने वाली कॉल को कॉल गार्ड के माध्यम से जांचता है</string>
+    <string name="role_missing">आने वाली कॉल को रोकने के लिए आवश्यक</string>
+    <string name="role_button">कॉल स्क्रीनिंग ऐप सेट करें</string>
+
+    <string name="contacts_perm_title">संपर्क अनुमति (अनुशंसित)</string>
+    <string name="contacts_perm_granted">सक्रिय — सेव किए गए अन-स्वीकृत नंबर भी जांचे जाएंगे</string>
+    <string name="contacts_perm_missing">संपर्क अनुमति के बिना Android सेव किए गए नंबरों को स्क्रीनिंग से छोड़ देता है। गैर-स्वीकृत सेव किए गए संपर्क ब्लॉक करने और संपर्क आयात करने के लिए आवश्यक।</string>
+    <string name="contacts_perm_button">अनुमति दें</string>
+
+    <string name="recent_blocked_title">हाल ही में ब्लॉक की गई कॉल</string>
+    <string name="view_all">सभी देखें</string>
+    <string name="no_recent_blocked">अभी तक कोई कॉल ब्लॉक नहीं हुई है। अस्वीकार की गई कॉल यहाँ दिखाई देंगी।</string>
+    <string name="warning_empty_whitelist">आपकी स्वीकृत सूची खाली है। कॉल गार्ड चालू रहने पर, नंबर जोड़ने तक सभी आने वाली कॉल ब्लॉक हो जाएंगी।</string>
+
+    <!-- Whitelist Screen -->
+    <string name="whitelist_title">स्वीकृत नंबर</string>
+    <string name="search_whitelist_hint">नाम या नंबर खोजें…</string>
+    <string name="add_number_btn">नंबर जोड़ें</string>
+    <string name="import_contacts_btn">संपर्क चुनें</string>
+    <string name="empty_whitelist_title">कोई स्वीकृत नंबर नहीं है</string>
+    <string name="empty_whitelist_desc">नंबर मैन्युअल रूप से जोड़ें या फ़ोन संपर्कों से चुनें। कॉल गार्ड चालू होने पर केवल इन्हीं नंबरों से कॉल आएगी।</string>
+    <string name="no_search_results">कोई मिलता-जुलता नंबर नहीं मिला।</string>
+    <string name="unnamed_contact">स्वीकृत नंबर</string>
+
+    <!-- Add / Edit Dialog -->
+    <string name="dialog_add_title">स्वीकृत नंबर जोड़ें</string>
+    <string name="dialog_edit_title">स्वीकृत नंबर संपादित करें</string>
+    <string name="field_name_label">नाम / लेबल (वैकल्पिक)</string>
+    <string name="field_name_hint">जैसे: माँ, ऑफिस</string>
+    <string name="field_phone_label">फ़ोन नंबर</string>
+    <string name="field_phone_hint">जैसे: +91 98765 43210</string>
+    <string name="error_invalid_phone">कम से कम 3 अंकों का मान्य फ़ोन नंबर दर्ज करें।</string>
+    <string name="error_duplicate_phone">यह फ़ोन नंबर पहले से स्वीकृत सूची में है।</string>
+    <string name="btn_save">सहेजें</string>
+    <string name="btn_cancel">रद्द करें</string>
+    <string name="btn_delete">हटाएं</string>
+    <string name="btn_edit">संपादित करें</string>
+
+    <!-- Delete confirmation -->
+    <string name="confirm_delete_title">स्वीकृत सूची से हटाएं?</string>
+    <string name="confirm_delete_msg">कॉल गार्ड चालू रहने पर %1$s से आने वाली कॉल अपने आप ब्लॉक हो जाएंगी।</string>
+
+    <!-- Import Contacts Sheet -->
+    <string name="import_sheet_title">संपर्कों से आयात करें</string>
+    <string name="search_contacts_hint">संपर्क खोजें…</string>
+    <string name="select_all">सभी चुनें</string>
+    <string name="clear_selection">साफ़ करें</string>
+    <string name="already_allowed">पहले से स्वीकृत</string>
+    <string name="import_selected_count">जोड़ें (%1$d)</string>
+    <string name="contacts_permission_rationale_title">संपर्क अनुमति आवश्यक</string>
+    <string name="contacts_permission_rationale_msg">माई प्राइवेट कॉल गार्ड कभी भी आपके संपर्क या कॉल डेटा को किसी सर्वर पर नहीं भेजता। यह अनुमति केवल डिवाइस पर संपर्क चुनने और अन-स्वीकृत कॉल की जांच के लिए उपयोग होती है।</string>
+    <string name="open_settings">सेटिंग्स खोलें</string>
+    <string name="no_contacts_found">इस डिवाइस पर कोई फ़ोन संपर्क नहीं मिला।</string>
+    <string name="loading_contacts">स्थानीय संपर्क लोड हो रहे हैं…</string>
+
+    <!-- Blocked History Screen -->
+    <string name="history_title">ब्लॉक कॉल इतिहास</string>
+    <string name="clear_history_btn">साफ़ करें</string>
+    <string name="confirm_clear_history_title">ब्लॉक इतिहास साफ़ करें?</string>
+    <string name="confirm_clear_history_msg">इससे ऐप में सभी ब्लॉक कॉल रिकॉर्ड हट जाएंगे। आपकी स्वीकृत सूची सुरक्षित रहेगी।</string>
+    <string name="empty_history_title">कोई ब्लॉक कॉल नहीं</string>
+    <string name="empty_history_desc">माई प्राइवेट कॉल गार्ड द्वारा रोकी गई सभी कॉल नंबर और समय के साथ यहाँ दिखाई देंगी।</string>
+    <string name="unknown_caller">अज्ञात / प्राइवेट नंबर</string>
+    <string name="allow_this_number">स्वीकृत करें</string>
+    <string name="rejected_badge">अस्वीकृत</string>
+
+    <!-- Feedback Snackbars -->
+    <string name="msg_number_added">स्वीकृत सूची में जोड़ा गया</string>
+    <string name="msg_number_updated">स्वीकृत नंबर अपडेट किया गया</string>
+    <string name="msg_number_removed">स्वीकृत सूची से हटाया गया</string>
+    <string name="msg_contacts_imported">%1$d संपर्क स्वीकृत सूची में जोड़े गए</string>
+    <string name="msg_history_cleared">ब्लॉक कॉल इतिहास साफ़ किया गया</string>
+    <string name="msg_role_not_granted">कॉल स्क्रीनिंग अनुमति नहीं दी गई</string>
+    <string name="msg_role_granted">कॉल स्क्रीनिंग अब सक्रिय है!</string>
+</resources>
